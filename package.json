@@ -1,8 +1,8 @@
 {
   "name": "dsh-hematology-expert",
-  "version": "1.0.0",
+  "version": "1.3.0",
   "private": false,
-  "description": "血液病学专家顾问：读血常规、涂片、骨髓、流式、免疫组化与分子报告，按 WHO5/ICC2022 与 2026 CSCO 指南给分型、鉴别、分层与方案骨架。技能随包分发，桌面端与 DSH-GO 手机端通用。Hematology consultant plugin for DeepSeek Harness: report reading, WHO5/ICC2022 typing, differential, risk stratification and guideline-anchored treatment skeletons.",
+  "description": "血液病学专家顾问：读血常规、涂片、骨髓、流式、免疫组化与分子报告，按 WHO5/ICC2022 与最新版指南给分型、鉴别、分层与方案骨架；按原文核实与 review 范式写综述，数字挂引用、治疗位置随最新版指南。技能随包分发，桌面端与 DSH-GO 手机端通用。Hematology consultant plugin for DeepSeek Harness: report reading, WHO5/ICC2022 typing, differential, risk stratification, guideline-anchored treatment skeletons and evidence-anchored review writing.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -46,7 +46,9 @@
     "leukemia",
     "myeloma",
     "血液病学",
-    "报告判读"
+    "报告判读",
+    "综述撰写",
+    "review-writing"
   ],
   "author": "杨杨",
   "license": "MIT",

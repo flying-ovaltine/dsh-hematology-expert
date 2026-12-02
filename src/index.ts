@@ -3,7 +3,7 @@
  *
  * 只做一件事：把「知识载荷」
  *   resources/skills/hematology-expert/SKILL.md
- * 注册成 DSH 技能，让桌面端与 DSH-GO 手机端都能调用这套血液病判读与决策规则。
+ * 注册成 DSH 技能，让桌面端与 DSH-GO 手机端都能调用这套血液病判读、决策、进展与综述撰写规则。
  *
  * 运行时零依赖：宿主不把 @deepseek-ai/* 装进 profile，所以只写 import type。
  */
@@ -16,7 +16,7 @@ import type { Context } from '@deepseek-ai/cordis'
 
 export const name = 'hematology-expert-workbench'
 
-/** 只声明真正会用到的服务。 */
+/** 只声明真正会用到的服务；知识载荷与 references 全部随包分发，不依赖外部接口。 */
 export const inject = ['skills']
 
 /** 技能名。 */
